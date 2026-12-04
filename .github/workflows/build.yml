@@ -29,6 +29,9 @@ jobs:
       - name: Generate Android platform files
         run: flutter create --project-name unlimited_images --platforms=android .
 
+      - name: Remove generated template tests
+        run: rm -rf test
+
       - name: Add Internet permission
         run: |
           python3 - <<'PY'
